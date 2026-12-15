@@ -171,3 +171,17 @@ export default defineEval({ description, async test(t) { const turn = await t.se
 6. **Manager's three options use `ctx.ask` in a workflow tool (`decide_exception`).** The options and amounts are computed in code; the manager's button press picks one; the free-text "another amount" comes from the manager's typed reply. `ctx.approval` doesn't exist in workflow tools, so the human check uses `answer.responder`, and the tool's approval request policy denies every caller who isn't an eligible approver.
 7. **Policy sync:** the skill can't be read by code at runtime, so `scripts/sync-policy.ts` copies the skill's JSON block to `agent/lib/data/policy.json` (run by `predev`, `prebuild` and `pretest`), and a unit test fails if the two ever differ.
 8. **Finance head:** the mock HR file has exactly the seven people the prompt lists. Harpreet is marked `financeHead: true` so that the ">₹5,000 overage goes to the finance head" rule has someone to route to.
+
+## Learned while building (verified on eve 1.14.0)
+
+- **Offline builds:** without network access to `ai-gateway.vercel.sh`, `eve info`/`eve build` fail to load model metadata unless `modelContextWindowTokens` is set on the agent. Both `agent.ts` files set `modelContextWindowTokens: 200_000`.
+- **`eve info`** prints tools, skills, subagents and schedules; `eve info --json` adds channels. Hooks have no line in either; the guard hook shows up in `.eve/compile/agent-entry.mjs` as `{"kind":"hook", ... "hooks/human-decision-guard.ts"}`.
+- **Environment in `eve dev`:** built-in channel credentials (`TELEGRAM_*`, `SLACK_*`) were only picked up from `.env.local`, not from the shell environment. Variables read by Hisaab's own code at request time (`DEV_ACTING_AS`, `HISAAB_DEV_DRIVER`, `HISAAB_DATA_DIR`) work from either.
+- **Dev sessions:** the eve channel only lets session members post to a session. `sessionAccess` (dev only) admits other dev personas, so a manager can answer an approval opened in finance's session, as people in one Slack thread would. The response policies still decide whether the answer counts.
+- **Approvals in practice:** `session.respond([{ interactionId, optionId: "approve" }])` from a person the response policy rejects leaves the request open (`status: "awaiting-input"`); the call never runs.
+- **`ctx.ask` free text:** answered with `respond([{ interactionId, text: "8,000" }])`; the answer carries `responder`.
+- **Evals:** eve bundles eval files into `node_modules/.cache/eve/evals/`, so `import.meta.url` paths break; eval helpers read fixtures from `process.cwd()` (the app root). `turn.awaitingInput()` checks one turn; `t.awaitingInput()` checks the end of the whole run.
+- **Tool stubs in evals** work with the dev auth function returning `allowToolStubs: true` (only while `EVE_DEV=1`).
+- **Scripted model for wiring checks:** `mockModel` from `eve/evals` can stand in for the model (`agent/lib/dev-driver-model.ts`), switched on only when `EVE_DEV=1` and `HISAAB_DEV_DRIVER=1`. `eve build` still bundles it; it is unreachable in production because `EVE_DEV` is never set there.
+- **Telegram webhook in `eve dev`:** a POST to `/eve/v1/telegram` without the secret header, or with a wrong one, gets `401`. With the right one it returns `200` and runs `onMessage`.
+- **Slack in `eve dev`:** a POST to `/eve/v1/slack` with a bad `x-slack-signature` gets `401`. With a valid signature, `onAppMention` decides; only a finance/manager mention started a turn (checked with `eve traces list --json`).
