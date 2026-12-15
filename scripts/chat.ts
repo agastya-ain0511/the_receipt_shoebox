@@ -16,6 +16,7 @@
 import { readFileSync } from "node:fs";
 import { createInterface } from "node:readline/promises";
 import { Client } from "eve/client";
+import { parsePhoto } from "./chat-parse";
 
 const args = process.argv.slice(2);
 const flag = (name: string, fallback: string) => {
@@ -36,8 +37,11 @@ let session: Session = (await client.sessions.create({ headers: headers() })).se
 let pending: Pending[] = [];
 
 function photoMessage(path: string, caption: string) {
+  if (/\.(heic|heif)$/i.test(path)) {
+    throw new Error(`HEIC photos aren't supported. Convert it first: sips -s format jpeg "${path}" --out receipt.jpg`);
+  }
   const bytes = readFileSync(path);
-  const mediaType = /\.png$/i.test(path) ? "image/png" : "image/jpeg";
+  const mediaType = /\.png$/i.test(path) ? "image/png" : /\.webp$/i.test(path) ? "image/webp" : "image/jpeg";
   return [
     { type: "text" as const, text: caption || "Here's a receipt." },
     { type: "file" as const, data: `data:${mediaType};base64,${bytes.toString("base64")}`, mediaType, filename: path.split("/").pop() },
@@ -94,8 +98,8 @@ for await (const raw of rl) {
       continue;
     }
     if (line.startsWith("/photo ")) {
-      const [, path, ...rest] = line.split(/\s+/);
-      await show(await session.send(photoMessage(path!, rest.join(" ")), { headers: headers() }));
+      const { path, caption } = parsePhoto(line.slice(7));
+      await show(await session.send(photoMessage(path, caption), { headers: headers() }));
     } else if (pending[0]) {
       const open = pending[0];
       const n = Number(line);
