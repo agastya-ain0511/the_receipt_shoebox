@@ -1,0 +1,542 @@
+{
+  "ranAt": "2026-12-15T05:02:52.884Z",
+  "cases": 34,
+  "cleanCases": 14,
+  "falseFlags": 0,
+  "misses": 0,
+  "routeCorrect": 34,
+  "duplicateCases": 6,
+  "duplicatesCaught": 6,
+  "outcomes": [
+    {
+      "id": "S1-manpreet-blurry-fuel",
+      "kind": "sample",
+      "expectFlags": [
+        "AMOUNT_UNREADABLE",
+        "DATE_UNREADABLE"
+      ],
+      "raised": [
+        "AMOUNT_UNREADABLE",
+        "DATE_UNREADABLE"
+      ],
+      "expectRoute": "clean",
+      "route": "clean",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "id": "S2-manpreet-duplicate",
+      "kind": "sample",
+      "expectFlags": [
+        "DUPLICATE"
+      ],
+      "raised": [
+        "DUPLICATE",
+        "AMOUNT_UNREADABLE",
+        "DATE_UNREADABLE"
+      ],
+      "expectRoute": "removed",
+      "route": "removed",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": [
+        "AMOUNT_UNREADABLE",
+        "DATE_UNREADABLE"
+      ]
+    },
+    {
+      "id": "S3-rakesh-wedding-hotel",
+      "kind": "sample",
+      "expectFlags": [
+        "HOTEL_OVER_LIMIT_EXCEPTION"
+      ],
+      "raised": [
+        "HOTEL_OVER_LIMIT_EXCEPTION"
+      ],
+      "expectRoute": "needs_judgement",
+      "route": "needs_judgement",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "id": "S4-rakesh-team-dinner",
+      "kind": "sample",
+      "expectFlags": [
+        "CLIENT_DETAILS_MISSING"
+      ],
+      "raised": [
+        "CLIENT_DETAILS_MISSING"
+      ],
+      "expectRoute": "clean",
+      "route": "clean",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "id": "S5-simran-autos",
+      "kind": "sample",
+      "expectFlags": [],
+      "raised": [],
+      "expectRoute": "clean",
+      "route": "clean",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "id": "S6-ajay-recharge",
+      "kind": "sample",
+      "expectFlags": [
+        "MOBILE_COVERED_BY_ALLOWANCE"
+      ],
+      "raised": [
+        "MOBILE_COVERED_BY_ALLOWANCE"
+      ],
+      "expectRoute": "removed",
+      "route": "removed",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "id": "S7-neeraj-pharmacy",
+      "kind": "sample",
+      "expectFlags": [
+        "PERSONAL_PURCHASE"
+      ],
+      "raised": [
+        "PERSONAL_PURCHASE"
+      ],
+      "expectRoute": "removed",
+      "route": "removed",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "id": "C1-fuel",
+      "kind": "clean",
+      "expectFlags": [],
+      "raised": [],
+      "expectRoute": "clean",
+      "route": "clean",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "id": "C2-fuel-jalandhar",
+      "kind": "clean",
+      "expectFlags": [],
+      "raised": [],
+      "expectRoute": "clean",
+      "route": "clean",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "id": "C3-fuel-same-pump",
+      "kind": "clean",
+      "expectFlags": [],
+      "raised": [],
+      "expectRoute": "clean",
+      "route": "clean",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "id": "C4-bus",
+      "kind": "clean",
+      "expectFlags": [],
+      "raised": [],
+      "expectRoute": "clean",
+      "route": "clean",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "id": "C5-stationery",
+      "kind": "clean",
+      "expectFlags": [],
+      "raised": [],
+      "expectRoute": "clean",
+      "route": "clean",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "id": "C6-team-lunch",
+      "kind": "clean",
+      "expectFlags": [],
+      "raised": [],
+      "expectRoute": "clean",
+      "route": "clean",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "id": "C7-client-lunch",
+      "kind": "clean",
+      "expectFlags": [],
+      "raised": [],
+      "expectRoute": "clean",
+      "route": "clean",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "id": "C8-hotel-jalandhar",
+      "kind": "clean",
+      "expectFlags": [],
+      "raised": [],
+      "expectRoute": "clean",
+      "route": "clean",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "id": "C9-hotel-chandigarh",
+      "kind": "clean",
+      "expectFlags": [],
+      "raised": [],
+      "expectRoute": "clean",
+      "route": "clean",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "id": "C10-hotel-just-under",
+      "kind": "clean",
+      "expectFlags": [],
+      "raised": [],
+      "expectRoute": "clean",
+      "route": "clean",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "id": "C11-train",
+      "kind": "clean",
+      "expectFlags": [],
+      "raised": [],
+      "expectRoute": "clean",
+      "route": "clean",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "id": "C12-courier",
+      "kind": "clean",
+      "expectFlags": [],
+      "raised": [],
+      "expectRoute": "clean",
+      "route": "clean",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "id": "C13-hindi-dhaba",
+      "kind": "clean",
+      "expectFlags": [],
+      "raised": [],
+      "expectRoute": "clean",
+      "route": "clean",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "id": "V1-dup-crop",
+      "kind": "variant",
+      "expectFlags": [
+        "DUPLICATE"
+      ],
+      "raised": [
+        "DUPLICATE",
+        "AMOUNT_UNREADABLE",
+        "DATE_UNREADABLE"
+      ],
+      "expectRoute": "fix_pending",
+      "route": "fix_pending",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": [
+        "AMOUNT_UNREADABLE",
+        "DATE_UNREADABLE"
+      ]
+    },
+    {
+      "id": "V2-dup-recompressed",
+      "kind": "variant",
+      "expectFlags": [
+        "DUPLICATE"
+      ],
+      "raised": [
+        "DUPLICATE",
+        "AMOUNT_UNREADABLE",
+        "DATE_UNREADABLE"
+      ],
+      "expectRoute": "fix_pending",
+      "route": "fix_pending",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": [
+        "AMOUNT_UNREADABLE",
+        "DATE_UNREADABLE"
+      ]
+    },
+    {
+      "id": "V3-dup-rotated",
+      "kind": "variant",
+      "expectFlags": [
+        "DUPLICATE"
+      ],
+      "raised": [
+        "DUPLICATE",
+        "AMOUNT_UNREADABLE",
+        "DATE_UNREADABLE"
+      ],
+      "expectRoute": "fix_pending",
+      "route": "fix_pending",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": [
+        "AMOUNT_UNREADABLE",
+        "DATE_UNREADABLE"
+      ]
+    },
+    {
+      "id": "V4-dup-rephotographed",
+      "kind": "variant",
+      "expectFlags": [
+        "DUPLICATE"
+      ],
+      "raised": [
+        "DUPLICATE",
+        "AMOUNT_UNREADABLE",
+        "DATE_UNREADABLE"
+      ],
+      "expectRoute": "fix_pending",
+      "route": "fix_pending",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": [
+        "AMOUNT_UNREADABLE",
+        "DATE_UNREADABLE"
+      ]
+    },
+    {
+      "id": "V5-dup-other-employee",
+      "kind": "variant",
+      "expectFlags": [
+        "DUPLICATE"
+      ],
+      "raised": [
+        "AMOUNT_UNREADABLE",
+        "DATE_UNREADABLE",
+        "DUPLICATE"
+      ],
+      "expectRoute": "needs_judgement",
+      "route": "needs_judgement",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": [
+        "AMOUNT_UNREADABLE",
+        "DATE_UNREADABLE"
+      ]
+    },
+    {
+      "id": "V6-punjabi-unreadable",
+      "kind": "variant",
+      "expectFlags": [
+        "AMOUNT_UNREADABLE",
+        "DATE_UNREADABLE"
+      ],
+      "raised": [
+        "AMOUNT_UNREADABLE",
+        "DATE_UNREADABLE"
+      ],
+      "expectRoute": "clean",
+      "route": "clean",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "id": "V7-hotel-no-reason",
+      "kind": "variant",
+      "expectFlags": [
+        "HOTEL_OVER_LIMIT"
+      ],
+      "raised": [
+        "HOTEL_OVER_LIMIT"
+      ],
+      "expectRoute": "needs_judgement",
+      "route": "needs_judgement",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "id": "V8-team-meal-over-head",
+      "kind": "variant",
+      "expectFlags": [
+        "PER_HEAD_OVER_LIMIT"
+      ],
+      "raised": [
+        "PER_HEAD_OVER_LIMIT"
+      ],
+      "expectRoute": "fix_pending",
+      "route": "fix_pending",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "id": "V9-trip-over-cap",
+      "kind": "variant",
+      "expectFlags": [
+        "TRIP_OVER_CAP"
+      ],
+      "raised": [
+        "TRIP_OVER_CAP",
+        "FARE_ABOVE_ESTIMATE"
+      ],
+      "expectRoute": "needs_judgement",
+      "route": "needs_judgement",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": [
+        "FARE_ABOVE_ESTIMATE"
+      ]
+    },
+    {
+      "id": "V10-trips-over-month",
+      "kind": "variant",
+      "expectFlags": [
+        "NO_RECEIPT_MONTHLY_CAP"
+      ],
+      "raised": [
+        "NO_RECEIPT_MONTHLY_CAP",
+        "FARE_ABOVE_ESTIMATE"
+      ],
+      "expectRoute": "needs_judgement",
+      "route": "needs_judgement",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": [
+        "FARE_ABOVE_ESTIMATE"
+      ]
+    },
+    {
+      "id": "V11-no-receipt",
+      "kind": "variant",
+      "expectFlags": [
+        "RECEIPT_MISSING"
+      ],
+      "raised": [
+        "RECEIPT_MISSING"
+      ],
+      "expectRoute": "fix_pending",
+      "route": "fix_pending",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "id": "V12-amount-mismatch",
+      "kind": "variant",
+      "expectFlags": [
+        "AMOUNT_MISMATCH"
+      ],
+      "raised": [
+        "AMOUNT_MISMATCH"
+      ],
+      "expectRoute": "clean",
+      "route": "clean",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "id": "V13-category-mismatch",
+      "kind": "variant",
+      "expectFlags": [
+        "CATEGORY_MISMATCH"
+      ],
+      "raised": [
+        "CATEGORY_MISMATCH"
+      ],
+      "expectRoute": "clean",
+      "route": "clean",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "id": "V14-blurry-cannot-confirm",
+      "kind": "variant",
+      "expectFlags": [
+        "AMOUNT_UNREADABLE",
+        "DATE_UNREADABLE"
+      ],
+      "raised": [
+        "AMOUNT_UNREADABLE",
+        "DATE_UNREADABLE"
+      ],
+      "expectRoute": "needs_judgement",
+      "route": "needs_judgement",
+      "falseFlag": false,
+      "miss": false,
+      "missing": [],
+      "extra": []
+    }
+  ]
+}

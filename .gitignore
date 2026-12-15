@@ -7,7 +7,7 @@ node_modules
 .output
 .nitro
 dist
-.data
+.data*
 *.zip
 *.bundle
 .DS_Store

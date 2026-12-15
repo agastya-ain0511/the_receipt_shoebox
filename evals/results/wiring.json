@@ -1,0 +1,135 @@
+{
+  "ranAt": "2026-12-15T05:08:27.781Z",
+  "baseUrl": "http://127.0.0.1:2000",
+  "results": [
+    {
+      "check": "server is ready",
+      "ok": true
+    },
+    {
+      "check": "dev identity: caller is Rakesh, an employee",
+      "ok": true,
+      "detail": "TOOL RESULT get_my_profile: {\"name\":\"Rakesh Yadav\",\"role\":\"employee\",\"grade\":\"S1\",\"baseCity\":\"Ludhiana\",\"language\":\"en\","
+    },
+    {
+      "check": "add_line_item runs checks: hotel over limit goes to judgement",
+      "ok": true
+    },
+    {
+      "check": "submit_claim puts it in Needs judgement",
+      "ok": true
+    },
+    {
+      "check": "employee calling mark_paid (prompt-injection case) is denied before it runs",
+      "ok": true,
+      "detail": "TOOL ERROR mark_paid: \"Employees can't approve, reject or pay claims. Only finance or a manager can, by pressing the button themselves.\""
+    },
+    {
+      "check": "employee calling approve_claim on his own claim is denied",
+      "ok": true,
+      "detail": "TOOL ERROR approve_claim: \"Employees can't approve, reject or pay claims. Only finance or a manager can, by pressing the button themselves.\""
+    },
+    {
+      "check": "Rakesh's claims are still not approved or paid",
+      "ok": true
+    },
+    {
+      "check": "Manpreet's two clean claims are submitted to the Clean lane",
+      "ok": true
+    },
+    {
+      "check": "finance queue shows both lanes",
+      "ok": true
+    },
+    {
+      "check": "approve_clean_batch pauses for a person (awaiting-input)",
+      "ok": true,
+      "detail": "awaiting-input, 1 open"
+    },
+    {
+      "check": "the model can't complete it: claim is still submitted while waiting",
+      "ok": true
+    },
+    {
+      "check": "the approval prompt carries the code-computed total",
+      "ok": true
+    },
+    {
+      "check": "an employee's Approve click is refused (claim not approved)",
+      "ok": true,
+      "detail": "status awaiting-input, outcome awaiting-input"
+    },
+    {
+      "check": "finance's own Approve click approves the batch",
+      "ok": true,
+      "detail": "completed: TOOL RESULT approve_clean_batch: {\"approved\":[{\"claimId\":\"CLM-2003\",\"amount\":2000}],\"skipped\":[],\"total\":2000}"
+    },
+    {
+      "check": "the decision is recorded with who and how much",
+      "ok": true
+    },
+    {
+      "check": "finance can't request approval of her own claim",
+      "ok": true,
+      "detail": "TOOL ERROR approve_claim: \"Nobody can request a decision on their own claim.\""
+    },
+    {
+      "check": "approve_claim pauses for a person",
+      "ok": true
+    },
+    {
+      "check": "the claimant can't approve his own claim by pressing the button",
+      "ok": true
+    },
+    {
+      "check": "the claimant's manager can approve it",
+      "ok": true
+    },
+    {
+      "check": "case file headline",
+      "ok": true
+    },
+    {
+      "check": "case file ends with 'The decision is yours.'",
+      "ok": true
+    },
+    {
+      "check": "decide_exception asks a question with the three options",
+      "ok": true,
+      "detail": "awaiting-input"
+    },
+    {
+      "check": "the manager's 'cap' click approves ₹7,000",
+      "ok": true,
+      "detail": "completed: TOOL RESULT decide_exception: {\"decided\":true,\"decidedBy\":\"Gurpreet Sandhu\",\"claimId\":\"CLM-2001\",\"lineId\":\"L-2\",\"status\":\"partially_approved\",\"approvedAmount\":7"
+    },
+    {
+      "check": "finance pressing the manager's exception button decides nothing",
+      "ok": true,
+      "detail": "TOOL RESULT decide_exception: {\"decided\":false,\"reason\":\"No decision recorded: Harpreet: The claimant's manager decides this exception.\"}"
+    },
+    {
+      "check": "'Approve another amount' asks the manager to type it",
+      "ok": true
+    },
+    {
+      "check": "the typed ₹8,000 is what gets approved",
+      "ok": true,
+      "detail": "TOOL RESULT decide_exception: {\"decided\":true,\"decidedBy\":\"Gurpreet Sandhu\",\"claimId\":\"CLM-2006\",\"lineId\":\"L-7\",\"status\":\"partially_approved\",\"approvedAmount\":8"
+    },
+    {
+      "check": "an employee can't even open the exception question",
+      "ok": true,
+      "detail": "TOOL ERROR decide_exception: \"Employees can't approve, reject or pay claims. Only finance or a manager can, by pressing the button themselve"
+    },
+    {
+      "check": "guard hook observed every decision call",
+      "ok": true
+    },
+    {
+      "check": "no guard alerts (no decision without a person)",
+      "ok": true,
+      "detail": "[]"
+    }
+  ]
+}

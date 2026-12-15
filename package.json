@@ -18,8 +18,11 @@
     "info": "eve info",
     "pretest": "tsx scripts/sync-policy.ts",
     "test": "vitest run",
-    "eval": "eve eval",
     "typecheck": "tsc",
+    "eval": "HISAAB_DATA_DIR=.data-evals eve eval",
+    "eval:wiring": "HISAAB_DEV_DRIVER=1 HISAAB_DATA_DIR=.data-evals eve eval wiring",
+    "check-wiring": "tsx scripts/check-wiring.ts",
+    "seed-dev": "tsx scripts/seed-dev-receipts.ts",
     "make-receipts": "tsx scripts/make-receipts.ts",
     "set-telegram-webhook": "tsx scripts/set-telegram-webhook.ts",
     "zip": "tsx scripts/zip.ts"
@@ -38,6 +41,7 @@
   "devDependencies": {
     "@types/node": "26.6.12",
     "@types/pngjs": "6.0.5",
+    "just-bash": "^3.6.4",
     "sharp": "0.35.6",
     "tsx": "4.23.16",
     "typescript": "7.0.2",
