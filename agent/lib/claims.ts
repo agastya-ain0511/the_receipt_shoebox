@@ -4,7 +4,7 @@ import { round2 } from "./calc";
 import { alcoholParts, blockingFlags, checkLine, effectiveAmount, effectiveCategory, judgementFlags, lineClaimable, looksLikePersonalPurchase } from "./checks";
 import { personById } from "./hr";
 import { getStore } from "./store";
-import type { Claim, Flag, LineItem, NoReceiptTrip, Person } from "./types";
+import type { Claim, Flag, Lane, LineItem, NoReceiptTrip, Person } from "./types";
 
 export class ClaimError extends Error {
   constructor(message: string) {
@@ -313,7 +313,7 @@ export function submitClaim(employee: Person, claimId: string, opts: { submitAny
       claim: claimView(claim),
     };
   }
-  const lane = toFix.length > 0 || judgementFlags(live).length > 0 ? "needs_judgement" : "clean";
+  const lane: Lane = toFix.length > 0 || judgementFlags(live).length > 0 ? "needs_judgement" : "clean";
   claim.status = "submitted";
   claim.lane = lane;
   claim.submittedAt = new Date().toISOString();

@@ -1,15 +1,35 @@
-import { eveChannel } from "eve/channels/eve";
-import { localDev, placeholderAuth, vercelOidc } from "eve/channels/auth";
+// eve's HTTP channel: used by `eve dev` (the REPL), `eve eval` and local curl.
+// It accepts callers only on a local development server. Real users reach
+// Hisaab through Telegram (employees) and Slack (finance and managers), so in
+// production this channel admits nobody (eve fails closed).
+//
+// Dev identity switch: start `eve dev` with DEV_ACTING_AS=<person id> (for
+// example DEV_ACTING_AS=rakesh), or send the header `x-hisaab-act-as: <id>`.
+// The caller then becomes `dev:<id>`, which lib/identity.ts maps to the HR
+// record. Both are ignored unless EVE_DEV=1, which only `eve dev` sets.
+import { ForbiddenError, localDev } from "eve/channels/auth";
+import { eveChannel, type EveAuthFn } from "eve/channels/eve";
+import { findPerson } from "../lib/hr";
+import { DEV_AUTHENTICATOR } from "../lib/identity";
 
-export default eveChannel({
-  auth: [
-    // Lets the eve TUI and your Vercel deployments reach the deployed agent.
-    vercelOidc(),
-    // Open on localhost for `eve dev` and the REPL; ignored in production.
-    localDev(),
-    // This placeholder will not allow browser requests in production.
-    // Replace it with your app's auth provider, like Auth.js or Clerk,
-    // or use none() for a public demo.
-    placeholderAuth(),
-  ],
-});
+const local = localDev();
+
+const devIdentity: EveAuthFn = async (request) => {
+  if (process.env.EVE_DEV !== "1") return null;
+  // localDev() checks that this really is a local development server and a local caller.
+  const caller = await local(request);
+  if (!caller) return null;
+  const actAs = request.headers.get("x-hisaab-act-as") ?? process.env.DEV_ACTING_AS;
+  if (!actAs) return { ...caller, allowToolStubs: true };
+  const person = findPerson(actAs);
+  if (!person) throw new ForbiddenError({ message: `DEV_ACTING_AS / x-hisaab-act-as: no person "${actAs}" in the mock HR data.` });
+  return {
+    authenticator: DEV_AUTHENTICATOR,
+    principalId: `dev:${person.id}`,
+    principalType: "user",
+    attributes: { name: person.name, role: person.role },
+    allowToolStubs: true,
+  };
+};
+
+export default eveChannel({ auth: [devIdentity] });
