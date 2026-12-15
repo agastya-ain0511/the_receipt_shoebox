@@ -164,15 +164,49 @@ npx eve info        # tools, skill, subagent; --json also lists channels
 
 In `eve dev`, put the Telegram and Slack credentials in `.env.local` (eve's channels read them from there).
 
-### Try it in the REPL (needs `AI_GATEWAY_API_KEY`)
+### Get a model key
+
+Hisaab's model runs through Vercel AI Gateway. Pick one way to connect:
+
+- **API key:** create a key at https://vercel.com/dashboard/ai/api-keys, and put `AI_GATEWAY_API_KEY=...` in `.env.local`.
+- **Vercel account:** run `npx eve link` (uses your Vercel login), or type `/login` inside `npm run dev`.
+
+On Windows, run the commands below in Git Bash or WSL: the `npm run eval*` scripts use `VAR=value command` syntax.
+
+### Talk to it with receipt photos
+
+eve's REPL has no way to attach a photo, so use the included chat script against the dev server:
 
 ```bash
-DEV_ACTING_AS=rakesh npm run dev      # you are Rakesh, a field employee
-DEV_ACTING_AS=harpreet npm run dev    # you are Harpreet, finance ("queue")
-DEV_ACTING_AS=gurpreet npm run dev    # you are Gurpreet, the manager
+npm run dev                          # terminal 1: starts the agent at http://127.0.0.1:2000
+npm run chat -- --as rakesh          # terminal 2: you are Rakesh
 ```
 
-Attach a receipt from `evals/fixtures/receipts/` and type as the employee would. Over HTTP, send the header `x-hisaab-act-as: <id>` instead. Both switches are ignored unless `EVE_DEV=1`, which only `eve dev` sets, so the eve HTTP channel admits nobody in production.
+In the chat:
+
+| Type | To |
+|---|---|
+| any message | talk as the current person |
+| `/photo evals/fixtures/receipts/restaurant-dinner.png Team dinner, client entertainment` | send a receipt photo (any JPEG or PNG works, including your own photos) |
+| `/as harpreet` | become someone else in the same conversation, as in a shared Slack thread |
+| `/new` | start a new conversation |
+| a number | press one of the buttons Hisaab shows (questions, Approve/Deny) |
+
+People: `manpreet`, `rakesh`, `simran`, `ajay`, `neeraj` (employees), `gurpreet` (their manager), `harpreet` (finance).
+
+**A run-through of the seven samples:**
+
+1. `--as rakesh`: `/photo evals/fixtures/receipts/restaurant-dinner.png Team dinner, client entertainment`, then answer with a client name.
+2. `--as rakesh`: `/photo evals/fixtures/receipts/hotel-amritsar.png Hotel Amritsar 2 nights. Only room available, wedding season`, then ask it to submit.
+3. `--as manpreet`: `/photo evals/fixtures/receipts/fuel-blurry.png Fuel bill, travel`. It's already in his November claim, so expect the duplicate question, then the ₹2,300 or ₹3,200 question.
+4. `--as simran`: `14 auto rides this month, 180 each. auto wale bill nahi dete`.
+5. `--as ajay`: `/photo evals/fixtures/receipts/mobile-recharge.png Recharge, office supplies`.
+6. `--as neeraj`: `/photo evals/fixtures/receipts/pharmacy.png Samples`.
+7. `/as harpreet`: `queue`, then `case file for Rakesh's hotel claim`, then `/as gurpreet`: `decide Rakesh's hotel exception` and pick a button.
+
+The plain REPL also works for text-only messages: `DEV_ACTING_AS=rakesh npm run dev`. Over HTTP, send the header `x-hisaab-act-as: <id>`. Both switches are ignored unless `EVE_DEV=1`, which only `eve dev` sets, so the eve HTTP channel admits nobody in production.
+
+Claims, receipts and the audit log are saved in `.data/`. Delete that folder to start again from the seed data.
 
 ### Check the wiring without a key
 
@@ -320,6 +354,6 @@ agent/
   lib/data/                    hr.json, past-claims.json, fares.json, policy.json (synced)
 evals/                         cases.ts (34 labelled claims), *.eval.ts, fixtures/, results/
 tests/                         vitest unit tests
-scripts/                       make-receipts, sync-policy, seed-dev-receipts, check-wiring, set-telegram-webhook, zip
+scripts/                       chat, make-receipts, sync-policy, seed-dev-receipts, check-wiring, set-telegram-webhook, zip
 docs/eve-notes.md              every eve API used, where it came from, and the departures
 ```

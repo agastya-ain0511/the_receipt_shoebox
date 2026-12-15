@@ -25,7 +25,8 @@
     "seed-dev": "tsx scripts/seed-dev-receipts.ts",
     "make-receipts": "tsx scripts/make-receipts.ts",
     "set-telegram-webhook": "tsx scripts/set-telegram-webhook.ts",
-    "zip": "tsx scripts/zip.ts"
+    "zip": "tsx scripts/zip.ts",
+    "chat": "tsx scripts/chat.ts"
   },
   "repository": {
     "type": "git",
