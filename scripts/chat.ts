@@ -36,6 +36,12 @@ type Pending = Result["interactions"][number];
 let session: Session = (await client.sessions.create({ headers: headers() })).session;
 let pending: Pending[] = [];
 
+async function restart(why: string) {
+  session = (await client.sessions.create({ headers: headers() })).session;
+  pending = [];
+  console.log(`(${why}, so I started a new one. Send your message again.)\n`);
+}
+
 function photoMessage(path: string, caption: string) {
   if (/\.(heic|heif)$/i.test(path)) {
     throw new Error(`HEIC photos aren't supported. Convert it first: sips -s format jpeg "${path}" --out receipt.jpg`);
@@ -57,7 +63,15 @@ async function show(response: Awaited<ReturnType<Session["send"]>>) {
   }
   const result = await response.result();
   if (result.reply) console.log(`\nHisaab: ${result.reply}\n`);
-  if (result.status === "failed") console.log(`(turn failed: ${result.error?.message})\n`);
+  if (result.status === "failed") {
+    const message = result.error?.message ?? "unknown error";
+    console.log(`(Hisaab couldn't answer: ${message})`);
+    if (/gateway|credential|api key|unauthor|401|403/i.test(message)) {
+      console.log("(Check AI_GATEWAY_API_KEY in .env.local, then stop and restart `npm run dev`.)");
+    }
+    console.log("");
+  }
+  if (result.sessionEnded) await restart("that conversation ended");
   pending = result.interactions.filter((i) => i.status === "open");
   for (const p of pending.slice(0, 1)) {
     console.log(`[${p.request.kind}] ${p.request.title ? `${p.request.title}: ` : ""}${p.request.prompt}`);
@@ -97,7 +111,9 @@ for await (const raw of rl) {
       prompt();
       continue;
     }
-    if (line.startsWith("/photo ")) {
+    if (line === "/photo") {
+      console.log("Usage: /photo <path to a JPEG or PNG> <caption>. Tip: type /photo and a space, then drag the photo from Finder into this window.\n");
+    } else if (line.startsWith("/photo ")) {
       const { path, caption } = parsePhoto(line.slice(7));
       await show(await session.send(photoMessage(path, caption), { headers: headers() }));
     } else if (pending[0]) {
@@ -110,7 +126,18 @@ for await (const raw of rl) {
       await show(await session.send(line, { headers: headers() }));
     }
   } catch (error) {
-    console.log(`(error: ${(error as Error).message})\n`);
+    const message = (error as Error).message;
+    if (/no longer active|session.*(ended|not found)/i.test(message)) {
+      try {
+        await restart("the conversation was no longer active");
+      } catch (e) {
+        console.log(`(couldn't start a new conversation: ${(e as Error).message}. Is \`npm run dev\` still running?)\n`);
+      }
+    } else if (/ECONNREFUSED|fetch failed/i.test(message)) {
+      console.log("(can't reach Hisaab. Is `npm run dev` running in the other tab?)\n");
+    } else {
+      console.log(`(error: ${message})\n`);
+    }
   }
   prompt();
 }
