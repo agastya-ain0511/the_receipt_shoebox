@@ -1,0 +1,43 @@
+{
+  "version": "sample-2026-12",
+  "sampleValuesPendingFinanceConfirmation": true,
+  "currency": "INR",
+  "confidenceThreshold": 0.85,
+  "hotel": {
+    "S1": {
+      "Amritsar": 3500,
+      "Ludhiana": 3000,
+      "Jalandhar": 3000,
+      "Chandigarh": 4000,
+      "Delhi": 5000,
+      "default": 3000
+    },
+    "S2AddOn": 1000
+  },
+  "meals": {
+    "teamPerHead": 750,
+    "clientEntertainmentPerHead": 1000
+  },
+  "alcohol": {
+    "reimbursable": false
+  },
+  "localConveyance": {
+    "noReceiptMaxPerTrip": 250,
+    "noReceiptMaxPerMonth": 3000
+  },
+  "exceptions": {
+    "financeHeadOverageAbove": 5000
+  },
+  "categories": [
+    "Travel – Fuel",
+    "Travel – Local conveyance",
+    "Travel – Intercity",
+    "Hotel",
+    "Meals – Team",
+    "Client entertainment",
+    "Samples",
+    "Office supplies",
+    "Mobile & internet (allowance only)",
+    "Other"
+  ]
+}

@@ -1,0 +1,1356 @@
+{
+  "fuel-blurry": {
+    "file": "fuel-blurry.png",
+    "reading": {
+      "vendor": {
+        "value": "Satluj Filling Station",
+        "confidence": 0.9
+      },
+      "date": {
+        "value": null,
+        "confidence": 0.3
+      },
+      "total": {
+        "value": null,
+        "confidence": 0.45,
+        "candidates": [
+          2300,
+          3200
+        ]
+      },
+      "gst": {
+        "value": null,
+        "confidence": 0.2
+      },
+      "city": {
+        "value": "Ludhiana",
+        "confidence": 0.88
+      },
+      "lineItems": [
+        {
+          "description": "Petrol",
+          "amount": null,
+          "confidence": 0.4,
+          "kind": "fuel"
+        }
+      ],
+      "receiptType": {
+        "value": "fuel",
+        "confidence": 0.95
+      },
+      "language": {
+        "value": "en",
+        "confidence": 0.95
+      },
+      "notes": "Image is blurred. The amount reads as either 2,300 or 3,200; the date is unreadable."
+    },
+    "sha256": "d82ae4f46a3fd5022110e7f875c0f95771d1b8e1ba4a4148acba497c0962344f",
+    "dhash": [
+      "0752026b0137313fd3c6d36657c06300d7c0af402f2a7ab828b05f08cc00535b",
+      "491c4b3c4adc499c4b3c8b5889908d928d908d108c12a410a410a400a408a40c",
+      "2535000c6c8502e962a14b0b000a00140039001519245c340373037029b0b518",
+      "c81ae81afe1af61af61ab60ef64ef64eb64ef66ee52ec32dc66d04ad032d076d"
+    ]
+  },
+  "hotel-amritsar": {
+    "file": "hotel-amritsar.png",
+    "reading": {
+      "vendor": {
+        "value": "Hotel Golden Courtyard",
+        "confidence": 0.97
+      },
+      "date": {
+        "value": "2026-12-06",
+        "confidence": 0.95
+      },
+      "total": {
+        "value": 9600,
+        "confidence": 0.98
+      },
+      "gst": {
+        "value": 1028.57,
+        "confidence": 0.93
+      },
+      "city": {
+        "value": "Amritsar",
+        "confidence": 0.97
+      },
+      "lineItems": [
+        {
+          "description": "Room tariff, 2 nights",
+          "amount": 8571.43,
+          "confidence": 0.95,
+          "kind": "room"
+        },
+        {
+          "description": "CGST 6%",
+          "amount": 514.29,
+          "confidence": 0.93,
+          "kind": "tax"
+        },
+        {
+          "description": "SGST 6%",
+          "amount": 514.29,
+          "confidence": 0.93,
+          "kind": "tax"
+        }
+      ],
+      "receiptType": {
+        "value": "hotel",
+        "confidence": 0.98
+      },
+      "language": {
+        "value": "en",
+        "confidence": 0.99
+      },
+      "nights": {
+        "value": 2,
+        "confidence": 0.97
+      },
+      "ratePerNight": {
+        "value": 4800,
+        "confidence": 0.9
+      }
+    },
+    "sha256": "19431cca5f40b7a7c2b4ae399f56a3e4f583656429668f92295e55e50cd1ab51",
+    "dhash": [
+      "8cae896e831e0c5c4b006580558049800cec5b3064004c0055ec35b055b091c6",
+      "955e935c933993499718933999189931a980a981a9808980888180018000caaa",
+      "8430825582538955800d80198335898d806d80558059802d818d833e896e8acc",
+      "caaa800020006888f8e8f86a786a786a73e2676663b667126d1623378536a556"
+    ]
+  },
+  "restaurant-dinner": {
+    "file": "restaurant-dinner.png",
+    "reading": {
+      "vendor": {
+        "value": "Punjabi Rasoi Family Restaurant",
+        "confidence": 0.96
+      },
+      "date": {
+        "value": "2026-12-10",
+        "confidence": 0.95
+      },
+      "total": {
+        "value": 6450,
+        "confidence": 0.97
+      },
+      "gst": {
+        "value": null,
+        "confidence": 0.5
+      },
+      "city": {
+        "value": "Ludhiana",
+        "confidence": 0.95
+      },
+      "lineItems": [
+        {
+          "description": "Dal Makhani x2",
+          "amount": 640,
+          "confidence": 0.94,
+          "kind": "food"
+        },
+        {
+          "description": "Paneer Tikka x3",
+          "amount": 930,
+          "confidence": 0.94,
+          "kind": "food"
+        },
+        {
+          "description": "Butter Chicken x2",
+          "amount": 980,
+          "confidence": 0.94,
+          "kind": "food"
+        },
+        {
+          "description": "Tandoori Roti x16",
+          "amount": 480,
+          "confidence": 0.94,
+          "kind": "food"
+        },
+        {
+          "description": "Veg Biryani x2",
+          "amount": 620,
+          "confidence": 0.94,
+          "kind": "food"
+        },
+        {
+          "description": "Soft drinks x8",
+          "amount": 480,
+          "confidence": 0.93,
+          "kind": "food"
+        },
+        {
+          "description": "Beer (Pint) x6",
+          "amount": 1200,
+          "confidence": 0.95,
+          "kind": "alcohol"
+        },
+        {
+          "description": "Gulab Jamun x8",
+          "amount": 480,
+          "confidence": 0.94,
+          "kind": "food"
+        },
+        {
+          "description": "Service + CGST/SGST",
+          "amount": 640,
+          "confidence": 0.9,
+          "kind": "tax"
+        }
+      ],
+      "receiptType": {
+        "value": "restaurant",
+        "confidence": 0.98
+      },
+      "language": {
+        "value": "en",
+        "confidence": 0.99
+      },
+      "headcount": {
+        "value": 8,
+        "confidence": 0.93
+      }
+    },
+    "sha256": "10cd6f13c565f17fdb948e18e09e3a929a39725115efcacde04f81c9edc7831e",
+    "dhash": [
+      "8ac68a9e6a7056000cec138069c069c07bc053805580538062e06cec6ce091c6",
+      "27522eb6299229542a712b142bb826793668380a90089008900880008000b118",
+      "843080c988c980bb8035805580358033806980698033898d801581a986ae9cae",
+      "b1188000c000c8026802e802a803e993659be22b572b51abd56bb44b928b951b"
+    ]
+  },
+  "mobile-recharge": {
+    "file": "mobile-recharge.png",
+    "reading": {
+      "vendor": {
+        "value": "TeleOne",
+        "confidence": 0.97
+      },
+      "date": {
+        "value": "2026-12-03",
+        "confidence": 0.97
+      },
+      "total": {
+        "value": 599,
+        "confidence": 0.98
+      },
+      "gst": {
+        "value": null,
+        "confidence": 0.6
+      },
+      "city": {
+        "value": null,
+        "confidence": 0.2
+      },
+      "lineItems": [
+        {
+          "description": "Prepaid recharge, 84 days",
+          "amount": 599,
+          "confidence": 0.97,
+          "kind": "recharge"
+        }
+      ],
+      "receiptType": {
+        "value": "mobile_recharge",
+        "confidence": 0.98
+      },
+      "language": {
+        "value": "en",
+        "confidence": 0.99
+      }
+    },
+    "sha256": "94e0c9791d2d96c6f83dc316e5e0afc3ad2324d7c8c6f9d837a4c5c1604ddabe",
+    "dhash": [
+      "9166806083300cec6e006f006b004b8055802a800cec65c06dc05b00800091c6",
+      "a93eab3cab1ca9348b3c8aba8b738b418bc1840184028404840480008000c924",
+      "8430800080258049805b898d80ab805d806d80298019800b898d833081e08170",
+      "c9248000800090109010b010701070ac712c312eb22a932e932a972a936a836a"
+    ]
+  },
+  "pharmacy": {
+    "file": "pharmacy.png",
+    "reading": {
+      "vendor": {
+        "value": "City Care Chemists",
+        "confidence": 0.96
+      },
+      "date": {
+        "value": "2026-12-05",
+        "confidence": 0.95
+      },
+      "total": {
+        "value": 2150,
+        "confidence": 0.97
+      },
+      "gst": {
+        "value": null,
+        "confidence": 0.4
+      },
+      "city": {
+        "value": "Ludhiana",
+        "confidence": 0.9
+      },
+      "lineItems": [
+        {
+          "description": "Pantocid-D 40mg x30",
+          "amount": 540,
+          "confidence": 0.93,
+          "kind": "medicine"
+        },
+        {
+          "description": "Telmikind 40 x30",
+          "amount": 480,
+          "confidence": 0.93,
+          "kind": "medicine"
+        },
+        {
+          "description": "Montair-LC x15",
+          "amount": 390,
+          "confidence": 0.93,
+          "kind": "medicine"
+        },
+        {
+          "description": "Shelcal 500 x60",
+          "amount": 460,
+          "confidence": 0.93,
+          "kind": "medicine"
+        },
+        {
+          "description": "Becosules Caps x20",
+          "amount": 280,
+          "confidence": 0.93,
+          "kind": "medicine"
+        }
+      ],
+      "receiptType": {
+        "value": "pharmacy",
+        "confidence": 0.97
+      },
+      "language": {
+        "value": "en",
+        "confidence": 0.98
+      },
+      "notes": "Patient: Self. Retail medicines, not trade samples."
+    },
+    "sha256": "9b0e1c2a2ccaa70111d999d7488c5637b89e99689712f4f188800e2b0d6d8520",
+    "dhash": [
+      "853e857895564ab06c000cec44e049c071806b8065c052400cec5c40800091c6",
+      "a1e4b1ccb2ceb2e6a2e7b2f5a3f7b2f5a675b47590159013901280028000aaaa",
+      "8430800081c5898d81b5805980398071806d80d5898d800982ad9d5681588358",
+      "aaaa8000a000a204220452045112519a507a313a58ba18ba99b288fa9cfa985a"
+    ]
+  },
+  "hindi-dhaba": {
+    "file": "hindi-dhaba.png",
+    "reading": {
+      "vendor": {
+        "value": "Sharma Vaishno Dhaba",
+        "confidence": 0.9
+      },
+      "date": {
+        "value": "2026-12-11",
+        "confidence": 0.92
+      },
+      "total": {
+        "value": 480,
+        "confidence": 0.94
+      },
+      "gst": {
+        "value": null,
+        "confidence": 0.3
+      },
+      "city": {
+        "value": "Khanna",
+        "confidence": 0.88
+      },
+      "lineItems": [
+        {
+          "description": "Thali x2",
+          "amount": 360,
+          "confidence": 0.9,
+          "kind": "food"
+        },
+        {
+          "description": "Lassi x2",
+          "amount": 120,
+          "confidence": 0.9,
+          "kind": "food"
+        }
+      ],
+      "receiptType": {
+        "value": "restaurant",
+        "confidence": 0.93
+      },
+      "language": {
+        "value": "hi",
+        "confidence": 0.97
+      },
+      "headcount": {
+        "value": 2,
+        "confidence": 0.7
+      }
+    },
+    "sha256": "919a1bfb9501ac38253763d040c60a0204c9d12e5ce3f6123f6c2490023829ef",
+    "dhash": [
+      "91c680e081e081604c00cc00670050005000580080003f0058004000800091c6",
+      "988a988898a8988884088438842584258005800580008000800080008000c690",
+      "84308000800080058003803b8005800580058019801c800d8160806080e08470",
+      "c6908000800080008000800050005000521052108210861086e48ee48ee6aee6"
+    ]
+  },
+  "punjabi-dhaba": {
+    "file": "punjabi-dhaba.png",
+    "reading": {
+      "vendor": {
+        "value": null,
+        "confidence": 0.4
+      },
+      "date": {
+        "value": "2026-12-12",
+        "confidence": 0.6
+      },
+      "total": {
+        "value": null,
+        "confidence": 0.55,
+        "candidates": [
+          360
+        ]
+      },
+      "gst": {
+        "value": null,
+        "confidence": 0.2
+      },
+      "city": {
+        "value": null,
+        "confidence": 0.3
+      },
+      "lineItems": [],
+      "receiptType": {
+        "value": "restaurant",
+        "confidence": 0.7
+      },
+      "language": {
+        "value": "pa",
+        "confidence": 0.9
+      },
+      "notes": "Gurmukhi text; low confidence on vendor and total."
+    },
+    "sha256": "9d1a8d7154c7e5ea6c4ca4ee828d2c3baecbc175b1495c9c73f12f9d61698ccb",
+    "dhash": [
+      "93c6816080c080c04c004c006700580018003000800037005000c000800091c6",
+      "988a988898889c8884088420842184258005800180008000800080008000c690",
+      "84308000800080058003803b80038007800580198008800d80c080c081608430",
+      "c6908000800080008000800060005000521062108210861086c48ee48ee4aea6"
+    ]
+  },
+  "hotel-amritsar-3490": {
+    "file": "hotel-amritsar-3490.png",
+    "reading": {
+      "vendor": {
+        "value": "Hotel City Heart",
+        "confidence": 0.97
+      },
+      "date": {
+        "value": "2026-11-13",
+        "confidence": 0.95
+      },
+      "total": {
+        "value": 3490,
+        "confidence": 0.98
+      },
+      "gst": {
+        "value": 373.93,
+        "confidence": 0.92
+      },
+      "city": {
+        "value": "Amritsar",
+        "confidence": 0.97
+      },
+      "lineItems": [
+        {
+          "description": "Standard room, 1 night",
+          "amount": 3116.07,
+          "confidence": 0.95,
+          "kind": "room"
+        },
+        {
+          "description": "GST 12%",
+          "amount": 373.93,
+          "confidence": 0.92,
+          "kind": "tax"
+        }
+      ],
+      "receiptType": {
+        "value": "hotel",
+        "confidence": 0.98
+      },
+      "language": {
+        "value": "en",
+        "confidence": 0.99
+      },
+      "nights": {
+        "value": 1,
+        "confidence": 0.97
+      },
+      "ratePerNight": {
+        "value": 3490,
+        "confidence": 0.95
+      }
+    },
+    "sha256": "240212cd4ce63d408af63ef39fdf7a7c7f33c8c71360710655f517405bd3be5b",
+    "dhash": [
+      "91c686b086b886986e006aa346a60cec2d30650034000cec55003500800091c6",
+      "9ba89ba89ba89ba89bad9b2d999599b589b589b589b188378830803080308080",
+      "8430800080538055898d801b8059834b898d9ac8baa98019869e8298829086b0",
+      "80808200820083089308524852485248524452444b244a268a248a248a648a24"
+    ]
+  },
+  "fuel-clear-1": {
+    "file": "fuel-clear-1.png",
+    "reading": {
+      "vendor": {
+        "value": "Bharat Highway Fuels",
+        "confidence": 0.96
+      },
+      "date": {
+        "value": "2026-12-02",
+        "confidence": 0.96
+      },
+      "total": {
+        "value": 2000,
+        "confidence": 0.97
+      },
+      "gst": {
+        "value": null,
+        "confidence": 0.5
+      },
+      "city": {
+        "value": "Ludhiana",
+        "confidence": 0.93
+      },
+      "lineItems": [
+        {
+          "description": "Petrol 19.31 L @ 103.60",
+          "amount": 2000,
+          "confidence": 0.94,
+          "kind": "fuel"
+        }
+      ],
+      "receiptType": {
+        "value": "fuel",
+        "confidence": 0.96
+      },
+      "language": {
+        "value": "en",
+        "confidence": 0.99
+      }
+    },
+    "sha256": "fc7d85ad66dfbcf6a610cc0f0c4dfd849fa6a3a69aa04d56e94eaa01b853cbae",
+    "dhash": [
+      "91c6845884d8869cd7c0560080000cec59b049f00cec550015008000800091c6",
+      "cddc8dd08d508dd48dd58d558dd58dc585c585c585c58545844480008000b496",
+      "84308000800080578055898d822c82e5898d898d801d801c869c845884d88430",
+      "b4968000800099105950585078505850584c5c4c554c5444944c854c854cc44e"
+    ]
+  },
+  "fuel-clear-2": {
+    "file": "fuel-clear-2.png",
+    "reading": {
+      "vendor": {
+        "value": "Doaba Service Station",
+        "confidence": 0.96
+      },
+      "date": {
+        "value": "2026-12-09",
+        "confidence": 0.96
+      },
+      "total": {
+        "value": 1500,
+        "confidence": 0.97
+      },
+      "gst": {
+        "value": null,
+        "confidence": 0.5
+      },
+      "city": {
+        "value": "Jalandhar",
+        "confidence": 0.93
+      },
+      "lineItems": [
+        {
+          "description": "Diesel 16.72 L @ 89.70",
+          "amount": 1500,
+          "confidence": 0.94,
+          "kind": "fuel"
+        }
+      ],
+      "receiptType": {
+        "value": "fuel",
+        "confidence": 0.96
+      },
+      "language": {
+        "value": "en",
+        "confidence": 0.99
+      }
+    },
+    "sha256": "a338c940b3587169e9e3663b1e6a8306d2883ba12b10e4bba194062dd2199768",
+    "dhash": [
+      "91c685a884988698d640560080000cec58705b700cec550015008000800091c6",
+      "cddc8dd08d508dd19dd58d558dd58dc585c185c585c58445844180008000b496",
+      "84308000800080578055898d81208165898d898d8015801c869886d88a588430",
+      "b4968000800071105910585058507850584c7c4c554c5444744c854c854cc44e"
+    ]
+  },
+  "fuel-clear-3": {
+    "file": "fuel-clear-3.png",
+    "reading": {
+      "vendor": {
+        "value": "Satluj Filling Station",
+        "confidence": 0.96
+      },
+      "date": {
+        "value": "2026-12-14",
+        "confidence": 0.96
+      },
+      "total": {
+        "value": 2500,
+        "confidence": 0.97
+      },
+      "gst": {
+        "value": null,
+        "confidence": 0.5
+      },
+      "city": {
+        "value": "Ludhiana",
+        "confidence": 0.93
+      },
+      "lineItems": [
+        {
+          "description": "Petrol 24.13 L @ 103.60",
+          "amount": 2500,
+          "confidence": 0.94,
+          "kind": "fuel"
+        }
+      ],
+      "receiptType": {
+        "value": "fuel",
+        "confidence": 0.96
+      },
+      "language": {
+        "value": "en",
+        "confidence": 0.99
+      }
+    },
+    "sha256": "c85c6745ba7acb24382fd54f5133c02b8e7f49f329857c1a28e0b7940ed31dbd",
+    "dhash": [
+      "91c68d4c84cc8530c680560080000cec59b049700cec550015008000800091c6",
+      "cddc8dd08d508dd18dd18d518dd58dc585c185c585c58541844180008000b496",
+      "84308000800080578055898d822882e5898d898d8015801c83508edc8d4c8430",
+      "b4968000800061107950585058507850584c5c4c754c7444644c854c854cc44e"
+    ]
+  },
+  "bus-ticket": {
+    "file": "bus-ticket.png",
+    "reading": {
+      "vendor": {
+        "value": "Punbus Roadways Ticket",
+        "confidence": 0.96
+      },
+      "date": {
+        "value": "2026-12-06",
+        "confidence": 0.96
+      },
+      "total": {
+        "value": 285,
+        "confidence": 0.97
+      },
+      "gst": {
+        "value": null,
+        "confidence": 0.5
+      },
+      "city": {
+        "value": "Ludhiana",
+        "confidence": 0.93
+      },
+      "lineItems": [
+        {
+          "description": "Ordinary fare, 1 adult",
+          "amount": 285,
+          "confidence": 0.94,
+          "kind": "other"
+        }
+      ],
+      "receiptType": {
+        "value": "transport_ticket",
+        "confidence": 0.96
+      },
+      "language": {
+        "value": "en",
+        "confidence": 0.99
+      }
+    },
+    "sha256": "6f2fcfe0747f246aa19b16cbdf66e4283b6cd2bede04e9b9a719ed5100da9054",
+    "dhash": [
+      "91c68dcc84d88758c600560080000cec697035700cec520012008000800091c6",
+      "cddc8dd08dd08dd18dd18d558d4585c585c585c585c58441844180008000b496",
+      "84308000800080378035898d81568169898d898d8015801c853884dc8c5c8430",
+      "b496800080006110791058505850585079505d4c554c754c654c854c854cc44e"
+    ]
+  },
+  "stationery": {
+    "file": "stationery.png",
+    "reading": {
+      "vendor": {
+        "value": "Guru Nanak Stationers",
+        "confidence": 0.96
+      },
+      "date": {
+        "value": "2026-12-04",
+        "confidence": 0.96
+      },
+      "total": {
+        "value": 340,
+        "confidence": 0.97
+      },
+      "gst": {
+        "value": null,
+        "confidence": 0.5
+      },
+      "city": {
+        "value": "Ludhiana",
+        "confidence": 0.93
+      },
+      "lineItems": [
+        {
+          "description": "Order book x4",
+          "amount": 240,
+          "confidence": 0.94,
+          "kind": "other"
+        },
+        {
+          "description": "Ball pens x10",
+          "amount": 100,
+          "confidence": 0.94,
+          "kind": "other"
+        }
+      ],
+      "receiptType": {
+        "value": "stationery",
+        "confidence": 0.96
+      },
+      "language": {
+        "value": "en",
+        "confidence": 0.99
+      }
+    },
+    "sha256": "d1deb8f39bcfd35a81daaf705984f060e08a3c5ddc66750e2d2d1ccbcdc45dc3",
+    "dhash": [
+      "91c685188db885b856004e000cec53005900530080004eec52008000800091c6",
+      "98ca9898988898899895988598b580a58425842584258425842180008000c690",
+      "8430800080008035898d898d803580758075898d802480158258824887588430",
+      "c690800080006210521052105210521052f052e456e456e466a486a486a4a6e4"
+    ]
+  },
+  "team-lunch": {
+    "file": "team-lunch.png",
+    "reading": {
+      "vendor": {
+        "value": "Haveli Family Dhaba",
+        "confidence": 0.96
+      },
+      "date": {
+        "value": "2026-12-08",
+        "confidence": 0.96
+      },
+      "total": {
+        "value": 2400,
+        "confidence": 0.97
+      },
+      "gst": {
+        "value": null,
+        "confidence": 0.5
+      },
+      "city": {
+        "value": "Ludhiana",
+        "confidence": 0.93
+      },
+      "lineItems": [
+        {
+          "description": "Lunch thali x4",
+          "amount": 1960,
+          "confidence": 0.94,
+          "kind": "food"
+        },
+        {
+          "description": "Lassi x4",
+          "amount": 440,
+          "confidence": 0.94,
+          "kind": "food"
+        }
+      ],
+      "receiptType": {
+        "value": "restaurant",
+        "confidence": 0.96
+      },
+      "language": {
+        "value": "en",
+        "confidence": 0.99
+      },
+      "headcount": {
+        "value": 4,
+        "confidence": 0.9
+      }
+    },
+    "sha256": "33df56005ccc68796d3c942e6f54797be8efd6baa7e116a4f0192efe7aecc57c",
+    "dhash": [
+      "91c686988db886b856004e000cec53805b804e0080004cec55008400800091c6",
+      "9a8a98989a889888999599859cf59ca584a5842584258425842080008000c690",
+      "8430800080008055894d898d800d80258035898d8024801582b882d886988430",
+      "c69080008000821052105210521052905284528456e456e486e486a486a4a6a4"
+    ]
+  },
+  "client-lunch": {
+    "file": "client-lunch.png",
+    "reading": {
+      "vendor": {
+        "value": "The Grand Pind Restaurant",
+        "confidence": 0.96
+      },
+      "date": {
+        "value": "2026-12-12",
+        "confidence": 0.96
+      },
+      "total": {
+        "value": 2700,
+        "confidence": 0.97
+      },
+      "gst": {
+        "value": null,
+        "confidence": 0.5
+      },
+      "city": {
+        "value": "Ludhiana",
+        "confidence": 0.93
+      },
+      "lineItems": [
+        {
+          "description": "Lunch buffet x3",
+          "amount": 2400,
+          "confidence": 0.94,
+          "kind": "food"
+        },
+        {
+          "description": "Fresh lime soda x3",
+          "amount": 300,
+          "confidence": 0.94,
+          "kind": "food"
+        }
+      ],
+      "receiptType": {
+        "value": "restaurant",
+        "confidence": 0.96
+      },
+      "language": {
+        "value": "en",
+        "confidence": 0.99
+      },
+      "headcount": {
+        "value": 3,
+        "confidence": 0.9
+      }
+    },
+    "sha256": "229022d8473d65de2c4238d5aea84f8e7f4a9bce0377a80280e9bc073e306673",
+    "dhash": [
+      "91c6828c8d3886b846004e000cec49805cc0544080004cec55008400800091c6",
+      "998a9898988898899895988598f598a581a5852584258425842180008000c690",
+      "8430800080008055894d898d81d580d5806d898d8024801d82f882588abc8430",
+      "c69080008000621052105210525052f052e452e456a456a466a486e486a4a664"
+    ]
+  },
+  "hotel-jalandhar": {
+    "file": "hotel-jalandhar.png",
+    "reading": {
+      "vendor": {
+        "value": "Hotel Doaba Residency",
+        "confidence": 0.96
+      },
+      "date": {
+        "value": "2026-12-11",
+        "confidence": 0.96
+      },
+      "total": {
+        "value": 2800,
+        "confidence": 0.97
+      },
+      "gst": {
+        "value": null,
+        "confidence": 0.5
+      },
+      "city": {
+        "value": "Jalandhar",
+        "confidence": 0.93
+      },
+      "lineItems": [
+        {
+          "description": "Single room 1 night",
+          "amount": 2500,
+          "confidence": 0.94,
+          "kind": "other"
+        },
+        {
+          "description": "GST 12%",
+          "amount": 300,
+          "confidence": 0.94,
+          "kind": "other"
+        }
+      ],
+      "receiptType": {
+        "value": "hotel",
+        "confidence": 0.96
+      },
+      "language": {
+        "value": "en",
+        "confidence": 0.99
+      },
+      "nights": {
+        "value": 1,
+        "confidence": 0.96
+      },
+      "ratePerNight": {
+        "value": 2800,
+        "confidence": 0.94
+      }
+    },
+    "sha256": "425a5b8553915bf2a53c488713f3e55f26592a5cdd80d4e9231005a9234033ac",
+    "dhash": [
+      "91c685188558851846004e000cec6ae06ae06c00800044ec55008400800091c6",
+      "98ca989899889899989598859cb59ca584e584a584258425842180008000c690",
+      "8430800080008055895d898d800b80a980ab898d8024801d8358855887588430",
+      "c69080008000421052105210529052905284528456e456e466e486e486e4a6a4"
+    ]
+  },
+  "hotel-chandigarh": {
+    "file": "hotel-chandigarh.png",
+    "reading": {
+      "vendor": {
+        "value": "Hotel Sector 17 Inn",
+        "confidence": 0.96
+      },
+      "date": {
+        "value": "2026-12-15",
+        "confidence": 0.96
+      },
+      "total": {
+        "value": 4000,
+        "confidence": 0.97
+      },
+      "gst": {
+        "value": null,
+        "confidence": 0.5
+      },
+      "city": {
+        "value": "Chandigarh",
+        "confidence": 0.93
+      },
+      "lineItems": [
+        {
+          "description": "Executive room 1 night",
+          "amount": 3393,
+          "confidence": 0.94,
+          "kind": "other"
+        },
+        {
+          "description": "GST 18%",
+          "amount": 607,
+          "confidence": 0.94,
+          "kind": "other"
+        }
+      ],
+      "receiptType": {
+        "value": "hotel",
+        "confidence": 0.96
+      },
+      "language": {
+        "value": "en",
+        "confidence": 0.99
+      },
+      "nights": {
+        "value": 1,
+        "confidence": 0.96
+      },
+      "ratePerNight": {
+        "value": 4000,
+        "confidence": 0.94
+      }
+    },
+    "sha256": "1f6547ae8461d7e7fa16c7836b07092bccba368567ff8af642ce99907831e52b",
+    "dhash": [
+      "91c685d88538873856004e000cec557055702400800044ec55008400800091c6",
+      "98ca989898889888989598859cb59ca584a584e584a58425842080008000c690",
+      "8430800080008055895d898d801381518555898d8024801d8318815884588430",
+      "c69080008000821052105290529052905284528456e456f486e486e486e4a4a4"
+    ]
+  },
+  "train-ticket": {
+    "file": "train-ticket.png",
+    "reading": {
+      "vendor": {
+        "value": "Ir E-Ticket (Sample)",
+        "confidence": 0.96
+      },
+      "date": {
+        "value": "2026-12-16",
+        "confidence": 0.96
+      },
+      "total": {
+        "value": 745,
+        "confidence": 0.97
+      },
+      "gst": {
+        "value": null,
+        "confidence": 0.5
+      },
+      "city": {
+        "value": "Ludhiana",
+        "confidence": 0.93
+      },
+      "lineItems": [
+        {
+          "description": "Chair car, 1 adult",
+          "amount": 745,
+          "confidence": 0.94,
+          "kind": "other"
+        }
+      ],
+      "receiptType": {
+        "value": "transport_ticket",
+        "confidence": 0.96
+      },
+      "language": {
+        "value": "en",
+        "confidence": 0.99
+      }
+    },
+    "sha256": "f3ca1ffd2222240a8c0f28caf510f206862362c033ed65acdc737e97fff9fb43",
+    "dhash": [
+      "91c685b885988258c600560080000cec52404ac00cec520012008000800091c6",
+      "cddc8dd08d508d508d558dd58dd585c185c5854584458445844c80008000b496",
+      "84308000800080378035898d818c81b5898d898d8015801c85b8865882488430",
+      "b496800080008110591059105950585078505d4c554c554c954c854c854cc44e"
+    ]
+  },
+  "courier": {
+    "file": "courier.png",
+    "reading": {
+      "vendor": {
+        "value": "Speed Couriers",
+        "confidence": 0.96
+      },
+      "date": {
+        "value": "2026-12-05",
+        "confidence": 0.96
+      },
+      "total": {
+        "value": 180,
+        "confidence": 0.97
+      },
+      "gst": {
+        "value": null,
+        "confidence": 0.5
+      },
+      "city": {
+        "value": "Ludhiana",
+        "confidence": 0.93
+      },
+      "lineItems": [
+        {
+          "description": "Sample parcel to Moga",
+          "amount": 180,
+          "confidence": 0.94,
+          "kind": "other"
+        }
+      ],
+      "receiptType": {
+        "value": "other",
+        "confidence": 0.96
+      },
+      "language": {
+        "value": "en",
+        "confidence": 0.99
+      }
+    },
+    "sha256": "f2a042b7b2c815d5c3181f92f473cd2f12c8363f2e7fd1c9add072e116cd55ef",
+    "dhash": [
+      "91c68270827085b8c680560080000cec696059e00cec520012008000800091c6",
+      "cddc8dd08d508dd08dd48dd58dd1854585c185c585458444844080008000b496",
+      "84308000800080378035898d81658169898d898d8015801c825881b881b08430",
+      "b496800080008110991059505850785059507c4c554c954c854c854c854cc44e"
+    ]
+  },
+  "fuel-blurry-copy": {
+    "file": "fuel-blurry-copy.png",
+    "reading": {
+      "vendor": {
+        "value": "Satluj Filling Station",
+        "confidence": 0.9
+      },
+      "date": {
+        "value": null,
+        "confidence": 0.3
+      },
+      "total": {
+        "value": null,
+        "confidence": 0.45,
+        "candidates": [
+          2300,
+          3200
+        ]
+      },
+      "gst": {
+        "value": null,
+        "confidence": 0.2
+      },
+      "city": {
+        "value": "Ludhiana",
+        "confidence": 0.88
+      },
+      "lineItems": [
+        {
+          "description": "Petrol",
+          "amount": null,
+          "confidence": 0.4,
+          "kind": "fuel"
+        }
+      ],
+      "receiptType": {
+        "value": "fuel",
+        "confidence": 0.95
+      },
+      "language": {
+        "value": "en",
+        "confidence": 0.95
+      },
+      "notes": "Image is blurred. The amount reads as either 2,300 or 3,200; the date is unreadable."
+    },
+    "sha256": "d82ae4f46a3fd5022110e7f875c0f95771d1b8e1ba4a4148acba497c0962344f",
+    "dhash": [
+      "0752026b0137313fd3c6d36657c06300d7c0af402f2a7ab828b05f08cc00535b",
+      "491c4b3c4adc499c4b3c8b5889908d928d908d108c12a410a410a400a408a40c",
+      "2535000c6c8502e962a14b0b000a00140039001519245c340373037029b0b518",
+      "c81ae81afe1af61af61ab60ef64ef64eb64ef66ee52ec32dc66d04ad032d076d"
+    ]
+  },
+  "fuel-blurry-crop": {
+    "file": "fuel-blurry-crop.jpg",
+    "reading": {
+      "vendor": {
+        "value": "Satluj Filling Station",
+        "confidence": 0.9
+      },
+      "date": {
+        "value": null,
+        "confidence": 0.3
+      },
+      "total": {
+        "value": null,
+        "confidence": 0.45,
+        "candidates": [
+          2300,
+          3200
+        ]
+      },
+      "gst": {
+        "value": null,
+        "confidence": 0.2
+      },
+      "city": {
+        "value": "Ludhiana",
+        "confidence": 0.88
+      },
+      "lineItems": [
+        {
+          "description": "Petrol",
+          "amount": null,
+          "confidence": 0.4,
+          "kind": "fuel"
+        }
+      ],
+      "receiptType": {
+        "value": "fuel",
+        "confidence": 0.95
+      },
+      "language": {
+        "value": "en",
+        "confidence": 0.95
+      },
+      "notes": "Image is blurred. The amount reads as either 2,300 or 3,200; the date is unreadable."
+    },
+    "sha256": "56f72b0e95106fed9290d8d28125f85cc685218d1d2716f77c48c1fb34c6a34d",
+    "dhash": [
+      "0752126b0137413ed3c5d36657c06300d7c0af402f487ab628b054c8ce36535b",
+      "491c4b3c4adc499c4b3c8b5889908d928d908d108c52a410a410a400a408a40c",
+      "25359a8c2cd502e992a1cd0b010a00140139001519245c34837d037029b0b518",
+      "c81ae81afe1af61af61ab40ef60ef64eb64ef66ee52ec32d866d04ad032d076d"
+    ]
+  },
+  "fuel-blurry-recompressed": {
+    "file": "fuel-blurry-recompressed.jpg",
+    "reading": {
+      "vendor": {
+        "value": "Satluj Filling Station",
+        "confidence": 0.9
+      },
+      "date": {
+        "value": null,
+        "confidence": 0.3
+      },
+      "total": {
+        "value": null,
+        "confidence": 0.45,
+        "candidates": [
+          2300,
+          3200
+        ]
+      },
+      "gst": {
+        "value": null,
+        "confidence": 0.2
+      },
+      "city": {
+        "value": "Ludhiana",
+        "confidence": 0.88
+      },
+      "lineItems": [
+        {
+          "description": "Petrol",
+          "amount": null,
+          "confidence": 0.4,
+          "kind": "fuel"
+        }
+      ],
+      "receiptType": {
+        "value": "fuel",
+        "confidence": 0.95
+      },
+      "language": {
+        "value": "en",
+        "confidence": 0.95
+      },
+      "notes": "Image is blurred. The amount reads as either 2,300 or 3,200; the date is unreadable."
+    },
+    "sha256": "b96a05f385fcd7118dfc3bbfbe7e85ea35794ddd74b7a401cdb82c950cd9fe2f",
+    "dhash": [
+      "0752126b0137093fd3c6d36657c06380d7c0afc02f007ab028b05a00cc00535b",
+      "49184b384ad849184b388b5889908d928d108d108c52a410a410a400a408a408",
+      "2535000c003502eb02a1000b000a00140039001519345c340161037029b0b518",
+      "e81ae81afc1af61af61ab40ef64ef74eb74ef66ee52ee32de76d24ad232d276d"
+    ]
+  },
+  "fuel-blurry-rotated": {
+    "file": "fuel-blurry-rotated.jpg",
+    "reading": {
+      "vendor": {
+        "value": "Satluj Filling Station",
+        "confidence": 0.9
+      },
+      "date": {
+        "value": null,
+        "confidence": 0.3
+      },
+      "total": {
+        "value": null,
+        "confidence": 0.45,
+        "candidates": [
+          2300,
+          3200
+        ]
+      },
+      "gst": {
+        "value": null,
+        "confidence": 0.2
+      },
+      "city": {
+        "value": "Ludhiana",
+        "confidence": 0.88
+      },
+      "lineItems": [
+        {
+          "description": "Petrol",
+          "amount": null,
+          "confidence": 0.4,
+          "kind": "fuel"
+        }
+      ],
+      "receiptType": {
+        "value": "fuel",
+        "confidence": 0.95
+      },
+      "language": {
+        "value": "en",
+        "confidence": 0.95
+      },
+      "notes": "Image is blurred. The amount reads as either 2,300 or 3,200; the date is unreadable."
+    },
+    "sha256": "1f7903ae0ca45d3b052d6cafb02c410b5ac8b5511628062ced740ae23432c044",
+    "dhash": [
+      "491c4b3c4adc499c4b3c8b5889908d928d908d108c12a410a410a400a408a40c",
+      "253d584cacd902ebe2a14d0b010a0014003900151934dc348371037029b0b518",
+      "c81ae81afc1af61af61ab60ef74ef64eb64ef66ee52ec32dc66d04ad032d076d",
+      "0752126b0137713ed3c4d36657c06300d7c0af402f6d7ab828b074cacc00435b"
+    ]
+  },
+  "fuel-blurry-photo": {
+    "file": "fuel-blurry-photo.jpg",
+    "reading": {
+      "vendor": {
+        "value": "Satluj Filling Station",
+        "confidence": 0.9
+      },
+      "date": {
+        "value": null,
+        "confidence": 0.3
+      },
+      "total": {
+        "value": null,
+        "confidence": 0.45,
+        "candidates": [
+          2300,
+          3200
+        ]
+      },
+      "gst": {
+        "value": null,
+        "confidence": 0.2
+      },
+      "city": {
+        "value": "Ludhiana",
+        "confidence": 0.88
+      },
+      "lineItems": [
+        {
+          "description": "Petrol",
+          "amount": null,
+          "confidence": 0.4,
+          "kind": "fuel"
+        }
+      ],
+      "receiptType": {
+        "value": "fuel",
+        "confidence": 0.95
+      },
+      "language": {
+        "value": "en",
+        "confidence": 0.95
+      },
+      "notes": "Image is blurred. The amount reads as either 2,300 or 3,200; the date is unreadable."
+    },
+    "sha256": "060458dd449b04a1e7bfab488d1159f6e18efc043ceb44e5a0af851a8797e802",
+    "dhash": [
+      "0752026b0137293ed3c5d36657c06300d7c0af402f4e7ab52cb06a4ecc00535b",
+      "4b1c4b3c4adc699c4b3c8b5889948d968d908d108c16b410b410b400b408b40c",
+      "2535000c8d6d02eb52a1ad0b010a00140039001519345c34836b037029b8b518",
+      "c812e812fe12f612f612960ed64ef74e964ed66ee52ec32dc66d04ad032d076d"
+    ]
+  }
+}

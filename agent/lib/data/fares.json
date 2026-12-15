@@ -1,0 +1,25 @@
+{
+  "note": "Sample fare model and distances for common Ludhiana routes. Not from a maps API. Distances in km, fares in rupees.",
+  "city": "Ludhiana",
+  "modes": {
+    "auto": { "base": 30, "baseKm": 1, "perKm": 18, "low": 0.8, "high": 1.3 },
+    "e-rickshaw": { "base": 20, "baseKm": 1, "perKm": 12, "low": 0.8, "high": 1.3 },
+    "cab": { "base": 60, "baseKm": 2, "perKm": 22, "low": 0.8, "high": 1.3 }
+  },
+  "routes": [
+    { "a": "Model Town", "b": "DMC Hospital", "km": 7.5 },
+    { "a": "Model Town", "b": "CMC Hospital", "km": 9 },
+    { "a": "Model Town", "b": "Ferozepur Road", "km": 8 },
+    { "a": "Model Town", "b": "Sarabha Nagar", "km": 6 },
+    { "a": "Model Town", "b": "Ghumar Mandi", "km": 5 },
+    { "a": "Model Town", "b": "Clock Tower", "km": 6.5 },
+    { "a": "Model Town", "b": "Railway Station", "km": 7 },
+    { "a": "Model Town", "b": "Bus Stand", "km": 5.5 },
+    { "a": "Civil Lines", "b": "DMC Hospital", "km": 4.5 },
+    { "a": "Civil Lines", "b": "CMC Hospital", "km": 6 },
+    { "a": "Sarabha Nagar", "b": "CMC Hospital", "km": 8.5 },
+    { "a": "Bus Stand", "b": "CMC Hospital", "km": 8 },
+    { "a": "Railway Station", "b": "DMC Hospital", "km": 6.5 },
+    { "a": "Ferozepur Road", "b": "Clock Tower", "km": 7.5 }
+  ]
+}

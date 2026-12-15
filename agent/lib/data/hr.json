@@ -1,0 +1,88 @@
+{
+  "note": "Mock HR data. All names, IDs and amounts are fictional. Telegram and Slack IDs are placeholders: replace them with real IDs when connecting the channels.",
+  "people": [
+    {
+      "id": "manpreet",
+      "name": "Manpreet Gill",
+      "role": "employee",
+      "grade": "S1",
+      "baseCity": "Ludhiana",
+      "managerId": "gurpreet",
+      "phoneAllowanceMonthly": 500,
+      "telegramUserId": "TG_MANPREET_PLACEHOLDER",
+      "slackUserId": "U_MANPREET_PLACEHOLDER",
+      "language": "hinglish"
+    },
+    {
+      "id": "rakesh",
+      "name": "Rakesh Yadav",
+      "role": "employee",
+      "grade": "S1",
+      "baseCity": "Ludhiana",
+      "managerId": "gurpreet",
+      "phoneAllowanceMonthly": 500,
+      "telegramUserId": "TG_RAKESH_PLACEHOLDER",
+      "slackUserId": "U_RAKESH_PLACEHOLDER",
+      "language": "en"
+    },
+    {
+      "id": "simran",
+      "name": "Simran Kaur",
+      "role": "employee",
+      "grade": "S1",
+      "baseCity": "Ludhiana",
+      "managerId": "gurpreet",
+      "phoneAllowanceMonthly": 500,
+      "telegramUserId": "TG_SIMRAN_PLACEHOLDER",
+      "slackUserId": "U_SIMRAN_PLACEHOLDER",
+      "language": "hinglish"
+    },
+    {
+      "id": "ajay",
+      "name": "Ajay Thakur",
+      "role": "employee",
+      "grade": "S1",
+      "baseCity": "Jalandhar",
+      "managerId": "gurpreet",
+      "phoneAllowanceMonthly": 600,
+      "telegramUserId": "TG_AJAY_PLACEHOLDER",
+      "slackUserId": "U_AJAY_PLACEHOLDER",
+      "language": "en"
+    },
+    {
+      "id": "neeraj",
+      "name": "Neeraj Sood",
+      "role": "employee",
+      "grade": "S1",
+      "baseCity": "Ludhiana",
+      "managerId": "gurpreet",
+      "phoneAllowanceMonthly": 500,
+      "telegramUserId": "TG_NEERAJ_PLACEHOLDER",
+      "slackUserId": "U_NEERAJ_PLACEHOLDER",
+      "language": "hi"
+    },
+    {
+      "id": "gurpreet",
+      "name": "Gurpreet Sandhu",
+      "role": "manager",
+      "grade": "S2",
+      "baseCity": "Ludhiana",
+      "phoneAllowanceMonthly": 800,
+      "telegramUserId": "TG_GURPREET_PLACEHOLDER",
+      "slackUserId": "U_GURPREET_PLACEHOLDER",
+      "language": "en"
+    },
+    {
+      "id": "harpreet",
+      "name": "Harpreet",
+      "role": "finance",
+      "grade": "S2",
+      "baseCity": "Ludhiana",
+      "phoneAllowanceMonthly": 600,
+      "telegramUserId": "TG_HARPREET_PLACEHOLDER",
+      "slackUserId": "U_HARPREET_PLACEHOLDER",
+      "financeHead": true,
+      "language": "en"
+    }
+  ]
+}
