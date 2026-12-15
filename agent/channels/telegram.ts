@@ -26,9 +26,13 @@ export default telegramChannel({
     if (!getStore().markDelivery(`telegram:${message.chat.id}:${message.messageId}`)) return null;
     const person = personByTelegramId(message.from.id);
     if (!person) {
-      await ctx.telegram.sendMessage(
-        "Namaste! I'm Hisaab, the expense-claim helper. I can't find this Telegram account in the staff records, so I can't open a claim for it. Please ask finance to add you, then send your receipt again.",
-      );
+      try {
+        await ctx.telegram.sendMessage(
+          "Namaste! I'm Hisaab, the expense-claim helper. I can't find this Telegram account in the staff records, so I can't open a claim for it. Please ask finance to add you, then send your receipt again.",
+        );
+      } catch (error) {
+        console.warn("[hisaab] couldn't send the unknown-user reply on Telegram", error);
+      }
       return null;
     }
     await ctx.telegram.startTyping();

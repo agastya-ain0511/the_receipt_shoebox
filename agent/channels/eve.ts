@@ -32,4 +32,10 @@ const devIdentity: EveAuthFn = async (request) => {
   };
 };
 
-export default eveChannel({ auth: [devIdentity] });
+export default eveChannel({
+  auth: [devIdentity],
+  // Dev only: let any dev persona join a session, like people sharing a Slack
+  // thread, so approvals can be answered by someone other than the requester.
+  // Whether their answer counts is still decided by the response policies.
+  sessionAccess: (caller) => process.env.EVE_DEV === "1" && caller.authenticator === DEV_AUTHENTICATOR,
+});
