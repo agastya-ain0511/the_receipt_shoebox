@@ -1,0 +1,49 @@
+{
+  "name": "hisaab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hisaab: an eve agent that checks expense claims at submission and leaves every decision to a person (The Receipt Shoebox).",
+  "type": "module",
+  "imports": {
+    "#*": "./agent/*",
+    "#evals/*": "./evals/*"
+  },
+  "scripts": {
+    "sync-policy": "tsx scripts/sync-policy.ts",
+    "predev": "tsx scripts/sync-policy.ts",
+    "dev": "eve dev",
+    "prebuild": "tsx scripts/sync-policy.ts",
+    "build": "eve build",
+    "start": "eve start",
+    "info": "eve info",
+    "pretest": "tsx scripts/sync-policy.ts",
+    "test": "vitest run",
+    "eval": "eve eval",
+    "typecheck": "tsc",
+    "make-receipts": "tsx scripts/make-receipts.ts",
+    "set-telegram-webhook": "tsx scripts/set-telegram-webhook.ts",
+    "zip": "tsx scripts/zip.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agastya-ain0511/the_receipt_shoebox.git"
+  },
+  "dependencies": {
+    "ai": "7.1.5",
+    "eve": "1.14.0",
+    "jpeg-js": "0.4.4",
+    "pngjs": "7.0.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/pngjs": "6.0.5",
+    "sharp": "0.35.6",
+    "tsx": "4.23.16",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
